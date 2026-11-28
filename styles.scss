@@ -1,0 +1,161 @@
+/*-- scss:defaults --*/
+// Variables. Colors and fonts come from _brand.yml.
+
+/*-- scss:rules --*/
+
+// Keep text lines a comfortable length.
+.content {
+  max-width: 760px;
+}
+
+// Navigation bar: plain, with a thin line under it.
+.navbar {
+  background-color: $body-bg !important;
+  border-bottom: 1px solid #E2E2E2;
+
+  .navbar-brand,
+  .nav-link,
+  .navbar-toggler {
+    color: $body-color !important;
+  }
+
+  .nav-link.active {
+    font-weight: 600;
+  }
+}
+
+.nav-footer {
+  background-color: $body-bg;
+  border-top: 1px solid #E2E2E2;
+}
+
+// Landing page header: photo next to name and links.
+.intro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+
+  img {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    object-position: 50% 30%;
+  }
+
+  .intro-text {
+    flex: 1 1 320px;
+  }
+
+  .intro-links a {
+    margin-right: 1rem;
+  }
+}
+
+// Timeline: on narrow screens it keeps a readable size and scrolls sideways.
+.timeline {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+
+  img {
+    min-width: 720px;
+  }
+}
+
+// Dated lists (positions, education, awards): date on the left, text on the right.
+.dated {
+  dl {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 0.35rem 1.25rem;
+    margin: 0;
+  }
+
+  dt {
+    font-weight: 400;
+    color: $secondary;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .dated dl {
+    grid-template-columns: 1fr;
+    gap: 0 0;
+  }
+
+  .dated dd {
+    margin-bottom: 0.6rem;
+  }
+}
+
+// Publications: filter buttons and the list.
+.pub-filters {
+  margin: 1rem 0 1.5rem;
+
+  .row-label {
+    display: inline-block;
+    min-width: 4.5rem;
+    color: $secondary;
+    font-size: 0.9rem;
+  }
+
+  button {
+    font: inherit;
+    font-size: 0.9rem;
+    background: $body-bg;
+    color: $body-color;
+    border: 1px solid #C8C8C8;
+    padding: 0.3rem 0.7rem;
+    margin: 0 0.35rem 0.5rem 0;
+    cursor: pointer;
+  }
+
+  button.active {
+    background: $body-color;
+    color: $body-bg;
+    border-color: $body-color;
+  }
+}
+
+.pub-year {
+  margin-top: 1.75rem;
+  font-size: 1.15rem;
+}
+
+.pub {
+  padding: 0.6rem 0;
+  border-top: 1px solid #ECECEC;
+
+  .pub-title {
+    font-weight: 600;
+  }
+
+  .pub-authors,
+  .pub-venue {
+    font-size: 0.95rem;
+    color: $secondary;
+  }
+
+  .pub-authors strong {
+    color: $body-color;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    border: 1px solid #C8C8C8;
+    padding: 0 0.4rem;
+    margin-right: 0.3rem;
+    color: $secondary;
+  }
+}
+
+.pub-count {
+  color: $secondary;
+  font-size: 0.9rem;
+}

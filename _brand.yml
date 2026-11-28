@@ -1,0 +1,34 @@
+# The look of the site: colors and fonts, in one place.
+# Change a value, save, and `quarto preview` shows the result immediately.
+# This is a neutral starting point, meant to be replaced when we design the look.
+
+color:
+  palette:
+    ink: "#1A1A1A"
+    paper: "#FFFFFF"
+    grey: "#5E5E5E"
+    accent: "#0B4F8A"
+  foreground: ink
+  background: paper
+  primary: accent       # links and buttons
+  secondary: grey       # muted text
+
+typography:
+  # Fonts are loaded from Google Fonts. To try another, change the family names
+  # below (any family from fonts.google.com works) and save.
+  fonts:
+    - family: EB Garamond
+      source: google
+      weight: [400, 600]
+    - family: Source Serif 4
+      source: google
+      weight: [400, 600]
+  base:
+    family: EB Garamond
+    size: 17px
+    line-height: 1.6
+  headings:
+    family: Source Serif 4
+    weight: 600
+  link:
+    decoration: underline

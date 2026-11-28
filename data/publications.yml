@@ -1,0 +1,341 @@
+# Made by scripts/bib_to_yml.R from data/citations.bib on 2026-11-27.
+# Do not edit by hand: edit citations.bib and run the script again.
+
+- key: gerdes2026adap1
+  title: A founder population reveals genetic variation with major effect on serious
+    mental illness
+  year: 2026
+  authors: Greta Gerdes, Veronica Tozzo, Susan K. Service, …, **J. F. De la Hoz**,
+    …, Javier I. Escobar, Chiara Sabatti, Victor I. Reus, Carrie E. Bearden, Benjamin
+    M. Neale, Carlos Lopez-Jaramillo, Nelson B. Freimer, Loes M. Olde Loohuis
+  venue: Under review
+  status: Under review
+  topics:
+  - Psychiatric genetics
+  first: 'false'
+  path: https://doi.org/10.64898/2026.09.25.26363706
+- key: schema2
+  title: Analysis of Rare Coding Variation Identifies New Genetic Contributors to
+    Schizophrenia
+  year: 2026
+  authors: Julia M. Sealock, …, **SCHEMA Consortium**, …, Mark J. Daly, Hailiang Huang,
+    Benjamin M. Neale
+  venue: Under review
+  status: Under review
+  topics:
+  - Psychiatric genetics
+  first: 'false'
+  path: https://doi.org/10.64898/2026.09.18.752670
+- key: bipex2
+  title: Rare coding variation implicates thirteen genes in bipolar disorder across
+    232,536 individuals from global populations
+  year: 2026
+  authors: Calwing Liao, …, **BIPEX Collection Scientists**, …, Mark J. Daly, Hailiang
+    Huang, Benjamin M. Neale
+  venue: Under review
+  status: Under review
+  topics:
+  - Psychiatric genetics
+  first: 'false'
+  path: https://doi.org/10.64898/2026.09.30.26364416
+- key: nightingale2026
+  title: Association of Genetic Liability to Psychiatric Disorders with Peripheral
+    Metabolic Dysregulation
+  year: 2026
+  authors: '**J. F. De la Hoz**, Younga Heather Lee, Justin Tubbs, William Meyerson,
+    Mihael Cudic, Devon Watts, Anne Feng Yen-Chen, Yulu Chen, Tian Ge, Jessica Lasky-Su,
+    Jordan W. Smoller'
+  venue: Accepted
+  status: Accepted
+  topics:
+  - Psychiatric genetics
+  first: 'true'
+  path: https://doi.org/10.64898/2026.06.06.26354927
+- key: functional2026
+  title: 'Functional Genomics Studies of Psychiatric Disorders in Individuals of Latin
+    American Populations: A Scoping Review'
+  year: 2026
+  authors: Luz M Porras, …, **Latin American Genomics Consortium**, …, Sintia Belangero,
+    Cynthia M Bulik, et al.
+  venue: '*American Journal of Medical Genetics Part B: Neuropsychiatric Genetics*
+    201(4): 227–245'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.1002/ajmg.b.33063
+- key: ancestry2026
+  title: Effect of ancestry and shared genetic architecture of serious mental illness
+    on symptoms and cognition in an admixed Latin American population
+  year: 2026
+  authors: Esteban Lopera Maya, Susan Service, Ana Diaz-Zuluaga, Mauricio Castaño
+    Ramirez, Juan Mejía, Johanna Valencia-Echeverry, Terri Teshiba, Ana Ramírez, **J.
+    F. De la Hoz**, Nelson Freimer, et al.
+  venue: Under review
+  status: Under review
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.21203/rs.3.rs-9658547/v1
+- key: butler2026pediatric
+  title: 'Post-pandemic Trends in Psychiatric Visits among Pediatric Emergency Department
+    Encounters: Evidence from a Large Healthcare System'
+  year: 2026
+  authors: '**J. F. De la Hoz\***, William Butler\*, Michele Cherro, Adeolu Funso
+    Oladunjoye, Daniel Hernandez, Jasmine Jack, Richard Seeber, Amanda Wilder, Whitney
+    Worsham, Joshua Zollman, Khadijah Watkins, Abigail Donovan, Janet Wozniak, Jordan
+    W. Smoller, Timothy E. Wilens, Halide Bilge Türközer'
+  venue: Under review
+  status: Under review
+  topics:
+  - Psychiatry
+  first: 'true'
+  path: ''
+- key: diaz2024misionorigen
+  title: 'A Latin American biobank for large-scale genetics research on severe mental
+    illness in Colombia: Study Protocol of the Misión Origen project.'
+  year: 2026
+  authors: Ana M Díaz-Zuluaga, Susan K. Service, **J. F. De la Hoz**, Carlos Lopez-Jaramillo,
+    Nelson B Freimer, Loes M Olde Loohuis, et al.
+  venue: In preparation
+  status: In preparation
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: ''
+- key: lian2025harmonization
+  title: 'A framework for retrospective harmonisation of mental health measures across
+    international cohorts: Evidence from the COVID-19 pandemic.'
+  year: 2026
+  authors: James Lian, Pedro F Zuccolo, Daniel Fatori, Omid Ebrahimi, Abhaya Adlakha,
+    **J. F. De la Hoz**, Adriana Carneiro, Heather Lee, CGMHC Consortium, Jordan W.
+    Smoller, André Brunoni, Sarah Bauermeister
+  venue: '*International Journal of Methods in Psychiatric Research*'
+  status: Published
+  topics:
+  - COVID-19
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.1101/2025.09.09.25335409
+- key: cudic2025covid
+  title: Would Lifting Versus Maintaining COVID-19 Containment Policies Have Reduced
+    Psychological Distress in the US?
+  year: 2026
+  authors: Mihael Cudic\*, **J. F. De la Hoz\***, Lorenza Dall'Aglio, Justin Tubbs,
+    Omid V. Ebrahimi, Emily Madsen, Dia Kabir, CGMHC Consortium, Zoey Zhou, Chris
+    Kennedy, Devon Watts, Karmel Choi, Vikram Patel, Miguel Hernan, Ronald C. Kessler,
+    Sarah Bauermeister, Andre Brunoni, Younga Heather Lee, Jordan W. Smoller
+  venue: Under review
+  status: Under review
+  topics:
+  - COVID-19
+  first: 'true'
+  path: https://doi.org/10.64898/2026.03.06.26347802
+- key: lagc2025
+  title: Psychiatric genetics in the diverse landscape of Latin American populations
+  year: 2025
+  authors: Estela M. Bruxel, Diego L. Rovaris, Sintia I. Belangero, …, **J. F. De
+    la Hoz**, …, Marcos L. Santoro, Elizabeth G. Atkinson, Paola Giusti-Rodríguez,
+    Janitza L. Montalvo-Ortiz, Latin American Genomics Consortium, et al.
+  venue: '*Nature Genetics*'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.1038/s41588-025-02127-z
+- key: delahoz2024nlp
+  title: 'Leveraging NLP for Psychiatric Phenotyping from Spanish EHR: Enabling the
+    Investigation of Transdiagnostic Symptom Profiles at Scale'
+  year: 2025
+  authors: '**J. F. De la Hoz\***, Clara Frydman-Gani\*, Alejandro Arias, Maria Perez
+    Vallejo, Daniel Londoño, Laura Mena, Ariel Seroussi, Susan Service, Ana M Díaz-Zuluaga,
+    Ana M. Ramírez, Johanna Valencia, Mauricio Castaño Ramírez, Victor I. Reus, Alex
+    AT Bui, Nelson B Freimer, Carlos Lopez-Jaramillo, Loes M Olde Loohuis'
+  venue: '*Complex Psychiatry*'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'true'
+  path: https://doi.org/10.1159/000546480
+- key: service2023mddtobd
+  title: 'Predicting Diagnostic Conversion From Major Depressive Disorder to Bipolar
+    Disorder: An EHR Based Study From Colombia'
+  year: 2025
+  authors: Susan K. Service, **J. F. De la Hoz**, Ana M. Diaz-Zuluaga, Alejandro Arias,
+    Aditya Pimplaskar, Chuc Luu, Laura Mena, Johanna Valencia-Echeverry, Mauricio
+    Castaño Ramírez, Carrie E. Bearden, Chiara Sabatti, Victor I. Reus, Carlos López-Jaramillo,
+    Nelson B. Freimer, Loes M. Olde Loohuis
+  venue: '*Bipolar Disorders* 27(1): 47-56'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.1111/bdi.13512
+- key: de2022analysis
+  title: Characterisation of serious mental illness trajectories through transdiagnostic
+    clinical features
+  year: 2025
+  authors: '**J. F. De la Hoz**, Alejandro Arias, Susan Service, Mauricio Castaño
+    Ramírez, Ana M Diaz-Zuluaga, Cristian Gallego, Sergio Ruiz Sánchez, Javier I Escobar,
+    Alex AT Bui, Carrie E Bearden, Victor I Reus, Carlos Lopez-Jaramillo, Nelson B
+    Freimer, Loes M Olde Loohuis'
+  venue: '*British Journal of Psychiatry*'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'true'
+  path: https://doi.org/10.1192/bjp.2025.107
+- key: Francia2023fibroblasts
+  title: Fibroblasts as an in vitro model of circadian genetic and genomic studies
+  year: 2024
+  authors: Marcelo Francia, Merel Bot, Toni Boltz, **J. F. De la Hoz**, Marco Boks,
+    René Kahn, Roel Ophoff
+  venue: '*Mammalian Genome*'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.1007/s00335-024-10050-7
+- key: song2024geospatial
+  title: Geospatial investigations in Colombia reveal variations in the distribution
+    of mood and psychotic disorders
+  year: 2024
+  authors: Janet Song, Mauricio Castaño Ramírez, Justin Okano, Susan Service, **J.
+    F. De la Hoz**, Ana M Diaz-Zuluaga, Cristian Vargas Upegui, Cristian Gallego,
+    Alejandro Arias, Alexandra Valderrama Sanchez, Terri Teshiba, Chiara Sabatti,
+    Ruben Gur, Carrie E Bearden, Javier I Escobar, Victor I Reus, Carlos Lopez-Jaramillo,
+    Nelson B Freimer, Loes M Olde Loohuis, Sally Blower
+  venue: '*Communications Medicine* 4(1): 26'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.1038/s43856-024-00441-x
+- key: upegui2020distinct
+  title: 'Distinct and shared contributions of diagnosis and symptom domains to cognitive
+    performance in severe mental illness in the Paisa population: a case-control study'
+  year: 2020
+  authors: Susan Service, Cristian Vargas Upegui, Mauricio Castaño Ramírez, Allison
+    M Port, Tyler M Moore, Marfred Munoz Umanes, Luis Guillermo Agudelo Arango, Ana
+    M Díaz-Zuluaga, Juanita Melo Espejo, María Cecilia López, Juan David Palacio,
+    Sergio Ruiz Sánchez, Johanna Valencia, Terri M Teshiba, Alesandra Espinoza, Loes
+    M Olde Loohuis, **J. F. De la Hoz**, Benjamin B Brodey, Chiara Sabatti, Javier
+    I Escobar, Victor I Reus, Carlos Lopez-Jaramillo, Ruben C Gur, Carrie E Bearden,
+    Nelson B Freimer
+  venue: '*The Lancet Psychiatry* 7(5): 411–419'
+  status: Published
+  topics:
+  - Psychiatric genetics
+  - Psychiatry
+  first: 'false'
+  path: https://doi.org/10.1016/S2215-0366(20)30098-5
+- key: brito2020telescope
+  title: 'Telescope: an interactive tool for managing large-scale analysis from mobile
+    devices'
+  year: 2020
+  authors: Jaqueline J Brito, Thiago Mosqueiro, Jeremy Rotman, Victor Xue, Douglas
+    J Chapski, **J. F. De la Hoz**, Paulo Matias, Lana S Martin, Alex Zelikovsky,
+    Matteo Pellegrini, Serghei Mangul
+  venue: '*GigaScience* 9(1): giz163'
+  status: Published
+  topics:
+  - Bioinformatics
+  first: 'false'
+  path: https://doi.org/10.1093/gigascience/giz163
+- key: de2020colombia
+  title: Is Colombia an example of successful containment of the 2020 COVID-19 pandemic?
+    A critical analysis of the epidemiological data, March to July 2020
+  year: 2020
+  authors: Fernando De la Hoz-Restrepo, Nelson J Alvis-Zakzuk, **J. F. De la Hoz**,
+    Alejandro De la Hoz, Luz Gómez Del Corral, Nelson Alvis-Guzmán
+  venue: '*International Journal of Infectious Diseases* 99: 522–529'
+  status: Published
+  topics:
+  - COVID-19
+  first: 'false'
+  path: https://doi.org/10.1016/j.ijid.2020.08.017
+- key: keller2020genomic
+  title: Genomic prediction of agronomic traits in common bean (Phaseolus vulgaris
+    L.) under environmental stress
+  year: 2020
+  authors: Beat Keller, Daniel Ariza-Suarez, **J. F. De la Hoz**, Johan Steven Aparicio,
+    Ana Elisabeth Portilla-Benavides, Hector Fabio Buendia, Victor Manuel Mayor, Bruno
+    Studer, Bodo Raatz
+  venue: '*Frontiers in plant science* 11: 1001'
+  status: Published
+  topics:
+  - Plant genomics
+  first: 'false'
+  path: https://doi.org/10.3389/fpls.2020.01001
+- key: diaz2020genetic
+  title: Genetic mapping for agronomic traits in a MAGIC population of common bean
+    (Phaseolus vulgaris L.) under drought conditions
+  year: 2020
+  authors: Santiago Diaz, Daniel Ariza-Suarez, Paulo Izquierdo, Juan David Lobaton,
+    **J. F. De la Hoz**, Fernando Acevedo, Jorge Duitama, Alberto F Guerrero, Cesar
+    Cajiao, Victor Mayor, Steve E Beebe, Bodo Raatz
+  venue: '*BMC genomics* 21(1): 1–20'
+  status: Published
+  topics:
+  - Plant genomics
+  first: 'false'
+  path: https://doi.org/10.1186/s12864-020-07213-6
+- key: fuentes2019structural
+  title: Structural variants in 3000 rice genomes
+  year: 2019
+  authors: Roven Rommel Fuentes, Dmytro Chebotarov, Jorge Duitama, Sean Smith, **J.
+    F. De la Hoz**, Marghoob Mohiyuddin, Rod A Wing, Kenneth L McNally, Tatiana Tatarinova,
+    Andrey Grigoriev, Ramil Mauleon, Nickolai Alexandrov
+  venue: '*Genome research* 29(5): 870–880'
+  status: Published
+  topics:
+  - Plant genomics
+  first: 'false'
+  path: https://doi.org/10.1101/gr.241240.118
+- key: worthington2019translocation
+  title: Translocation of a parthenogenesis gene candidate to an alternate carrier
+    chromosome in apomictic Brachiaria humidicola
+  year: 2019
+  authors: Margaret Worthington, Masumi Ebina, Naoki Yamanaka, Christopher Heffelfinger,
+    Constanza Quintero, Yeny Patricia Zapata, Juan Guillermo Perez, Michael Selvaraj,
+    Manabu Ishitani, Jorge Duitama, **J. F. De la Hoz**, Idupulapati Rao, Stephen
+    Dellaporta, Joe Tohme, Jacobo Arango
+  venue: '*BMC genomics* 20: 1–18'
+  status: Published
+  topics:
+  - Plant genomics
+  first: 'false'
+  path: https://doi.org/10.1186/s12864-018-5392-4
+- key: lobaton2018resequencing
+  title: Resequencing of common bean identifies regions of inter–gene pool introgression
+    and provides comprehensive resources for molecular breeding
+  year: 2018
+  authors: Juan David Lobaton, Tamara Miller, Juanita Gil, Daniel Ariza, **J. F. De
+    la Hoz**, Alvaro Soler, Steve E Beebe, Jorge Duitama, Paul Gepts, Bodo Raatz
+  venue: '*The plant genome* 11(2): 170068'
+  status: Published
+  topics:
+  - Plant genomics
+  first: 'false'
+  path: https://doi.org/10.3835/plantgenome2017.08.0068
+- key: perea2016bioinformatic
+  title: Bioinformatic analysis of genotype by sequencing (GBS) data with NGSEP
+  year: 2016
+  authors: Claudia Perea, **J. F. De la Hoz**, Daniel Felipe Cruz, Juan David Lobaton,
+    Paulo Izquierdo, Juan Camilo Quintero, Bodo Raatz, Jorge Duitama
+  venue: '*BMC genomics* 17(5): 539–551'
+  status: Published
+  topics:
+  - Bioinformatics
+  first: 'false'
+  path: https://doi.org/10.1186/s12864-016-2827-7
+

@@ -1,0 +1,105 @@
+---
+title: ""
+pagetitle: "Juan F. De la Hoz"
+---
+
+<!--
+  The landing page. Everything here is plain text:
+  - **bold**, *italic*, [link text](https://address)
+  - In the dated lists, the line with the date comes first and the
+    line starting with ":" under it is the entry. Move pairs of lines
+    to reorder; copy a pair to add a new entry.
+-->
+
+::: {.intro}
+![](images/portraitcentered.png){fig-alt="Portrait of Juan F. De la Hoz"}
+
+::: {.intro-text}
+# Juan F. De la Hoz
+
+Research Fellow, Massachusetts General Hospital and Harvard Medical School\
+Affiliate, Broad Institute of MIT and Harvard
+
+::: {.intro-links}
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=NAlC_iIAAAAJ&sortby=pubdate)
+[GitHub](https://github.com/juandelahoz)
+[Bluesky](https://bsky.app/profile/juandelahoz.bsky.social)
+[Email](mailto:jdelahozgomez@mgh.harvard.edu)
+:::
+:::
+:::
+
+I am a postdoctoral researcher at the [Center for Precision Psychiatry](https://www.massgeneral.org/psychiatry/research/precision-psychiatry) and the [Center for Genomic Medicine](https://cgm.massgeneral.org/) at Massachusetts General Hospital, where I work on understanding the clinical and molecular heterogeneity of psychiatric conditions. My work integrates real-world clinical data and large-scale biobanks to uncover the shared biological pathways that link mental and physical illness. 
+
+I did my PhD in Bioinformatics at UCLA, working with [Loes Olde Loohuis](https://loeslab.dgsom.ucla.edu/) and Nelson Freimer. My earlier work spans [bioinformatic algorithms](https://sourceforge.net/projects/ngsep/) and agricultural genomics.
+
+To ensure that advances in precision psychiatry benefit diverse populations, I have developed NLP tools for analyzing clinical notes in Spanish and contributed to expanding research infrastructure in my home country, Colombia.
+
+<!--
+  TIMELINE. The image is made by scripts/timeline.R from data/timeline.csv.
+  To remove the timeline from the page, delete the three lines below.
+
+::: {.timeline}
+![](images/timeline.svg){fig-alt="Timeline of training, positions and teaching"}
+:::
+-->
+
+::: {.dated}
+
+## Experience
+
+2024 – present
+: Research Fellow, Massachusetts General Hospital and Harvard Medical School
+
+2024 – present
+: Affiliate, Broad Institute of MIT and Harvard
+
+2018 – 2023
+: Graduate Student Researcher, Psychiatry, UCLA
+
+2022
+: Graduate Teaching Assistant, Life Sciences Core Education, UCLA
+
+2014 – 2017
+: Research Assistant, CIAT, Cali, Colombia
+
+## Education
+
+2017 – 2023
+: PhD in Bioinformatics, University of California, Los Angeles
+
+2015 – 2016
+: Specialization in Applied Statistics, Universidad del Valle
+
+2009 – 2014
+: Bachelor's in Microbiology, Universidad de los Andes
+
+## Awards
+
+2026
+: Poster of Distinction Award, Mass General Brigham Celebration of Science
+
+2024
+: Oral Presentation Award, World Congress of Psychiatric Genetics
+
+2024
+: Early Career Investigator Program, International Society of Psychiatric Genetics
+
+2021
+: Outstanding Teaching Assistant and Outstanding Mentorship, BIG Summer, UCLA
+
+2018 – 2020
+: NIMH T32 predoctoral fellowship, Neurobehavioral Genetics, UCLA
+
+2017 – 2021
+: Fulbright-Minciencias, Colombia
+
+## Service
+
+2027
+: Co-Chair, Gordon Research Seminar on Quantitative Genetics and Genomics
+
+2025 – 2026
+: Program Committee Member, World Congress of Psychiatric Genetics
+
+:::

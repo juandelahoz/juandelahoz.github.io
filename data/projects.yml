@@ -1,0 +1,38 @@
+# Projects shown on the Projects tab, in this order.
+# Each project has:
+#   title:       the name shown on the card
+#   subtitle:    a short line under the title (venue, year)
+#   description: one or two sentences
+#   image:       a figure in images/ (wide images look best)
+#   path:        where the card links (a DOI, a PDF in projects/, or a page)
+# To add a project, copy one block (from "- title" to "path") and edit it.
+
+- title: "Genetic Characterization of Clinical Trajectories in Major Depressive Disorder"
+  subtitle: "Gordon Research Seminar, 2025"
+  description: "Do people with depression follow distinct paths of comorbidity before and after their diagnosis?"
+  image: images/proj_mdd_traj.png
+  path: projects/DeLaHoz2025_MDDTrajectories.pdf
+
+- title: "Characterisation of serious mental illness trajectories through transdiagnostic clinical features"
+  subtitle: "British Journal of Psychiatry, 2025"
+  description: "What is the stability of a psychiatric diagnosis? Does it remain stable over time? How does diagnostic switching occur in serious mental illness?"
+  image: images/proj_traj.png
+  path: https://doi.org/10.1192/bjp.2025.107
+
+- title: "Leveraging NLP for Psychiatric Phenotyping from Spanish EHR"
+  subtitle: "Complex Psychiatry, 2025"
+  description: "How many psychiatric symptoms and behaviors can we extract from clinical notes? Can we extract them at scale using minimal computational resources?"
+  image: images/proj_nlp.png
+  path: https://doi.org/10.1159/000546480
+
+- title: "Predicting Diagnostic Conversion From Major Depressive Disorder to Bipolar Disorder: An EHR Based Study From Colombia"
+  subtitle: "Bipolar Disorders, 2025"
+  description: "What makes patients diagnosed with depression switch to a bipolar diagnosis? For those at highest risk, when does this switch take place?"
+  image: images/proj_md-bd.png
+  path: https://doi.org/10.1111/bdi.13512
+
+- title: "NGSEP: Next Generation Sequencing Experience Platform"
+  subtitle: "Open-source software"
+  description: "Tool for the analysis of NGS data for organisms with few genomic resources, such as reference genomes."
+  image: images/proj_ngsep.png
+  path: https://ngsep.sf.net

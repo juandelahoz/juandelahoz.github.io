@@ -1,0 +1,15 @@
+---
+title: "Publications"
+listing:
+  contents: data/publications.yml
+  template: _templates/publications.ejs
+  sort: false
+---
+
+<!--
+  This page is built from data/publications.yml, which is made from
+  data/citations.bib by scripts/bib_to_yml.R. To add a paper, add it to
+  citations.bib (the same file your CV uses) and run the script.
+-->
+
+Also on [Google Scholar](https://scholar.google.com/citations?hl=en&user=NAlC_iIAAAAJ&sortby=pubdate). \* equal contribution.

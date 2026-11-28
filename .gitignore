@@ -1,1 +1,10 @@
+# Built site and Quarto's temporary files (rebuilt every time)
+/_site/
+/.quarto/
+**/*.quarto_ipynb
+
+# macOS and R files that should never be committed
 .DS_Store
+.Rhistory
+.RData
+.Rproj.user/

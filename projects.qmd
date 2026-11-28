@@ -1,0 +1,18 @@
+---
+title: "Projects"
+listing:
+  contents: data/projects.yml
+  type: grid
+  grid-columns: 2
+  image-height: 220px
+  fields: [image, title, subtitle, description]
+  sort: false
+  categories: false
+  filter-ui: false
+  sort-ui: false
+---
+
+<!--
+  This page is built from data/projects.yml. Edit that file to add,
+  remove or reorder projects; the order in the file is the order shown.
+-->

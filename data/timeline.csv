@@ -1,0 +1,14 @@
+lane,label,start,end,show
+Education,"B.Sc. Universidad de los Andes",2009-08,2014-12,TRUE
+Education,"Univalle",2015-07,2016-06,TRUE
+Education,"Ph.D. UCLA",2017-09,2023-12,TRUE
+Positions,"CIAT",2014-06,2017-05,TRUE
+Positions,"UCLA",2018-07,2023-11,TRUE
+Positions,"MGH and Harvard Medical School",2023-12,,TRUE
+Positions,"Broad Institute",2024-01,,TRUE
+Positions,"Co-Chair, GRS",2025-02,2027-02,FALSE
+Teaching,"TA (3 courses)",2013-01,2014-12,TRUE
+Teaching,"R course",2016-04,2016-06,TRUE
+Teaching,"TA, BIG Summer",2021-06,2021-08,TRUE
+Teaching,"TA, LS30A",2022-09,2022-12,TRUE
+Teaching,"CIRTL",2023-01,2023-06,TRUE

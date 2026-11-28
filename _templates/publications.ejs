@@ -1,0 +1,84 @@
+<%
+// Template for the Publications tab. It reads data/publications.yml.
+// The topic and type buttons are built from whatever topics and statuses
+// appear in the data, so new ones show up automatically.
+// Keep the HTML lines below unindented: Quarto treats indented lines as code blocks.
+const topics = [...new Set(items.flatMap(i => i.topics || []))];
+const statusOrder = ['Published', 'Accepted', 'Under review', 'In preparation'];
+const statuses = statusOrder.filter(s => items.some(i => i.status === s));
+let lastYear = null;
+%>
+<div class="pub-filters" aria-label="Filter publications">
+<div>
+<span class="row-label">Topic</span>
+<button type="button" class="active" data-group="topic" data-value="all">All</button>
+<% for (const t of topics) { %><button type="button" data-group="topic" data-value="<%= t %>"><%= t %></button><% } %>
+</div>
+<div>
+<span class="row-label">Status</span>
+<button type="button" class="active" data-group="status" data-value="all">All</button>
+<% for (const s of statuses) { %><button type="button" data-group="status" data-value="<%= s %>"><%= s %></button><% } %>
+</div>
+<div>
+<span class="row-label">Author</span>
+<button type="button" data-group="first" data-value="true">First author</button>
+</div>
+</div>
+<p class="pub-count" aria-live="polite"></p>
+<div class="pub-list">
+<% for (const item of items) { %>
+<% if (item.year !== lastYear) { lastYear = item.year; %>
+<h2 class="pub-year" data-year="<%= item.year %>"><%= item.year %></h2>
+<% } %>
+<div class="pub" data-year="<%= item.year %>" data-status="<%= item.status %>" data-first="<%= item.first %>" data-topics="<%= (item.topics || []).join('|') %>">
+<div class="pub-title"><% if (item.path) { %><a href="<%= item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></div>
+<div class="pub-authors"><%- item.authors %></div>
+<div class="pub-venue"><%- item.venue %>
+<% for (const t of (item.topics || [])) { %><span class="tag"><%= t %></span><% } %>
+</div>
+</div>
+<% } %>
+</div>
+
+<script>
+(function () {
+  const filters = { topic: 'all', status: 'all', first: false };
+  const pubs = Array.from(document.querySelectorAll('.pub'));
+  const years = Array.from(document.querySelectorAll('.pub-year'));
+  const count = document.querySelector('.pub-count');
+
+  function apply() {
+    let shown = 0;
+    for (const p of pubs) {
+      const topics = p.dataset.topics.split('|');
+      const ok = (filters.topic === 'all' || topics.includes(filters.topic)) &&
+                 (filters.status === 'all' || p.dataset.status === filters.status) &&
+                 (!filters.first || p.dataset.first === 'true');
+      p.hidden = !ok;
+      if (ok) shown++;
+    }
+    for (const y of years) {
+      y.hidden = !pubs.some(p => !p.hidden && p.dataset.year === y.dataset.year);
+    }
+    count.textContent = shown === pubs.length
+      ? pubs.length + ' publications'
+      : 'Showing ' + shown + ' of ' + pubs.length + ' publications';
+  }
+
+  document.querySelectorAll('.pub-filters button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      const group = b.dataset.group;
+      if (group === 'first') {
+        filters.first = !filters.first;
+        b.classList.toggle('active', filters.first);
+      } else {
+        filters[group] = b.dataset.value;
+        document.querySelectorAll('.pub-filters button[data-group="' + group + '"]')
+          .forEach(function (o) { o.classList.toggle('active', o === b); });
+      }
+      apply();
+    });
+  });
+  apply();
+})();
+</script>

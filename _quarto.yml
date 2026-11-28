@@ -1,0 +1,46 @@
+# Site settings. This file controls the menu (tabs) and site-wide options.
+#
+# - To add a tab: create a page (e.g. funding.qmd) and add a line under navbar: left.
+# - To reorder tabs: move the lines.
+# - To hide a tab but keep the page online (e.g. for a QR code): remove its line here.
+#   The page still exists at its address, e.g. juandelahoz.github.io/funding.html
+
+project:
+  type: website
+  output-dir: _site
+  # Files copied to the site as they are (not processed by Quarto).
+  # Put any standalone HTML page or folder here to give it its own look.
+  resources:
+    - files/
+    - projects/
+
+website:
+  title: "Juan F. De la Hoz"
+  site-url: https://juandelahoz.github.io
+  favicon: images/favicon.png
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: publications.qmd
+        text: Publications
+      - href: contact.qmd
+        text: Contact
+    right:
+      - href: files/CV_2026_Juan_DeLaHoz.pdf
+        text: CV (PDF)
+  page-footer:
+    left: "Juan F. De la Hoz"
+    right: "Updated November 2026"
+
+format:
+  html:
+    # Colors and fonts live in _brand.yml. Finer details (spacing, borders) in styles.scss.
+    theme:
+      - brand
+      - styles.scss
+    toc: false
+    page-layout: article
+    email-obfuscation: javascript
